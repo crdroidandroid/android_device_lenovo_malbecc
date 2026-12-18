@@ -23,7 +23,8 @@ $(call inherit-product, device/lenovo/malbec/device.mk)
 
 PRODUCT_NAME := lineage_malbecc
 PRODUCT_DEVICE := malbecc
-PRODUCT_MANUFACTURER := Lenovo
+# Match TB376FC stock exactly. DAP checks the manufacturer case-sensitively.
+PRODUCT_MANUFACTURER := LENOVO
 PRODUCT_BRAND := Lenovo
 PRODUCT_MODEL := TB376FC
 
